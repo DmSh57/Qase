@@ -1,0 +1,29 @@
+package models;
+
+import com.google.gson.annotations.Expose;
+import com.google.gson.annotations.SerializedName;
+import com.google.gson.annotations.Since;
+import lombok.Builder;
+import lombok.Data;
+
+@Data
+@Builder
+public class ProjectRq {
+
+    @SerializedName("title")
+    @Expose
+    private String title;
+    @SerializedName("code")
+    @Expose
+    private String code;
+    @SerializedName("description")
+    @Expose
+    private String description;
+    @SerializedName("access")
+    @Expose
+    private String access;
+    @SerializedName("group")
+    @Expose
+    private String group;
+
+}
